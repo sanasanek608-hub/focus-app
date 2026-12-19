@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0c0f" />
+  <meta name="description" content="FOCUS — личная панель контроля экранного времени." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icon-192.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="FOCUS" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>FOCUS</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b0c0f;--panel:#14161b;--panel2:#1b1e25;--line:#292d36;--muted:#9298a5;--text:#f4f5f7;--accent:#b8f36b;--red:#ff7777;--blue:#8eb8ff;--radius:22px;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#20291b 0,transparent 35%),var(--bg);color:var(--text);min-height:100vh}
+    button,input,select{font:inherit}button{cursor:pointer}.app{max-width:980px;margin:0 auto;padding:24px 18px 44px}.top{display:flex;align-items:center;justify-content:space-between;margin:5px 0 25px}.brand{font-weight:900;letter-spacing:.18em;font-size:23px}.brand span{color:var(--accent)}.pill{font-size:11px;letter-spacing:.12em;color:var(--accent);border:1px solid #475b2e;border-radius:99px;padding:7px 10px}.hero{background:linear-gradient(145deg,#191d1b,#13151a 65%);border:1px solid #30372b;border-radius:28px;padding:24px;display:grid;grid-template-columns:1.2fr .8fr;gap:15px;align-items:center;box-shadow:0 20px 60px #0005}.eyebrow{font-size:11px;color:var(--muted);letter-spacing:.17em;font-weight:700}.hero h1{font-size:clamp(30px,5vw,47px);line-height:1.04;margin:12px 0 10px;letter-spacing:-.04em}.hero p{color:#a7adba;line-height:1.5;margin:0;max-width:420px}.ring-wrap{display:flex;justify-content:center}.ring{--pct:0;width:190px;height:190px;border-radius:50%;background:conic-gradient(var(--accent) calc(var(--pct)*1%),#30343b 0);display:grid;place-items:center;position:relative}.ring:before{content:"";position:absolute;inset:10px;border-radius:50%;background:#151817}.ring-inner{position:relative;text-align:center}.time{font-size:31px;font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.sub{color:var(--muted);font-size:12px;margin-top:5px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0 26px}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)}.stat{padding:16px}.stat small{color:var(--muted);display:block;font-size:12px}.stat strong{display:block;font-size:23px;margin-top:8px;font-variant-numeric:tabular-nums}.section-head{display:flex;align-items:center;justify-content:space-between;margin:24px 2px 12px}.section-head h2{font-size:17px;margin:0}.hint{font-size:11px;color:var(--muted)}.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}.card{padding:18px}.card h3{margin:0 0 14px;font-size:15px}.field{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}.field:last-child{border:0}.field label{font-size:13px;color:#d9dce2}.field input[type=number],.field input[type=time],.field select{background:#0d0f13;color:var(--text);border:1px solid #343945;border-radius:10px;padding:9px 10px;max-width:132px}.btn{border:0;border-radius:13px;padding:12px 15px;font-weight:750;background:var(--accent);color:#12170c}.btn.secondary{background:#242832;color:#eef0f4;border:1px solid #363b46}.btn.danger{background:#3a2024;color:#ffaaaa;border:1px solid #633238}.btnrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.app-list{display:grid;gap:9px}.app-row{display:flex;align-items:center;justify-content:space-between;padding:10px 11px;background:#101217;border:1px solid #292e38;border-radius:13px;gap:10px}.app-left{display:flex;align-items:center;gap:10px;font-size:13px}.app-icon{width:31px;height:31px;border-radius:10px;display:grid;place-items:center;background:#252a33;font-size:15px}.tag{font-size:10px;color:var(--muted)}.switch{appearance:none;width:39px;height:23px;border-radius:99px;background:#454b56;position:relative;flex:none;transition:.2s}.switch:checked{background:#8cba4d}.switch:before{content:"";position:absolute;width:17px;height:17px;top:3px;left:3px;border-radius:50%;background:white;transition:.2s}.switch:checked:before{left:19px}.notice{margin-top:16px;border:1px solid #66552b;background:#242013;color:#e8d8a8;border-radius:16px;padding:13px 15px;font-size:12px;line-height:1.5}.notice b{color:#fff0bd}.foot{text-align:center;color:#69717e;font-size:11px;margin-top:22px}.tabbar{display:flex;gap:7px;padding:6px;background:#111318;border:1px solid var(--line);border-radius:15px;margin:18px 0}.tab{flex:1;background:transparent;color:var(--muted);border:0;padding:10px;border-radius:10px;font-size:12px}.tab.active{background:#292e35;color:white}.view{display:none}.view.active{display:block}.empty{color:var(--muted);font-size:12px;line-height:1.5}.schedule-row{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;align-items:center;margin-top:9px}.schedule-row input{width:100%;background:#0d0f13;color:white;border:1px solid #343945;border-radius:10px;padding:9px}.xbtn{background:transparent;color:#aab1bd;border:1px solid #3b414c;border-radius:9px;padding:7px 10px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#eff7e4;color:#10150a;padding:11px 16px;border-radius:99px;font-size:12px;font-weight:700;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}
+    @media(max-width:680px){.app{padding:18px 14px 36px}.hero{grid-template-columns:1fr;padding:20px}.ring{width:165px;height:165px}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:19px}.grid{grid-template-columns:1fr}.section-head{margin-top:20px}}
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="top"><div class="brand">FOCUS<span>.</span></div><div class="pill">PERSONAL CONTROL</div></header>
+    <section class="hero">
+      <div><div class="eyebrow">ТВОЙ ДЕНЬ · <span id="today"></span></div><h1>Меньше шума.<br>Больше контроля.</h1><p>Твоя личная панель лимитов, привычек и фокус-сессий.</p></div>
+      <div class="ring-wrap"><div class="ring" id="ring"><div class="ring-inner"><div class="time" id="remain">03:00:00</div><div class="sub">осталось по плану</div></div></div></div>
+    </section>
+    <section class="stats">
+      <div class="stat"><small>Дневной лимит</small><strong id="limitStat">3 ч</strong></div>
+      <div class="stat"><small>Учтено вручную</small><strong id="usedStat">00:00</strong></div>
+      <div class="stat"><small>Осталось</small><strong id="leftStat">03:00</strong></div>
+    </section>
+    <nav class="tabbar" aria-label="Разделы">
+      <button class="tab active" data-tab="home">Обзор</button><button class="tab" data-tab="apps">Приложения</button><button class="tab" data-tab="schedule">Расписание</button>
+    </nav>
+    <section class="view active" id="home">
+      <div class="grid">
+        <div class="card">
+          <h3>Дневной лимит</h3>
+          <div class="field"><label for="dailyHours">Сколько времени сегодня</label><input id="dailyHours" type="number" min="0.25" max="24" step="0.25" value="3"></div>
+          <div class="field"><label>Сброс лимита</label><span class="tag">Каждый день · 00:00</span></div>
+          <div class="btnrow"><button class="btn" id="saveLimit">Сохранить лимит</button></div>
+        </div>
+        <div class="card">
+          <h3>Фокус-сессия</h3>
+          <p class="empty">Запусти сессию один раз. Счётчик ставится на паузу, когда FOCUS уходит в фон или экран блокируется, и автоматически продолжается при возвращении. На iOS событие блокировки экрана может обрабатываться системой не всегда.</p>
+          <div class="time" id="sessionClock">00:00:00</div>
+          <div class="btnrow"><button class="btn" id="startSession">Начать</button><button class="btn secondary" id="stopSession">Завершить</button></div>
+        </div>
+      </div>
+      <div class="notice"><b>Важно на этом этапе.</b> Эта версия — рабочий прототип панели и ручного учёта. Веб-приложение не может само читать полную статистику iPhone, блокировать Instagram/YouTube или ограничивать запуск других приложений. Для этого позже понадобится нативная часть iOS с разрешениями Apple Screen Time.</div>
+    </section>
+    <section class="view" id="apps">
+      <div class="card"><h3>Мои приложения</h3><p class="empty">Отметь приложения, которые хочешь оставить доступными. Сейчас это твой список-план; переключатели пока не блокируют приложения на iPhone.</p><div class="app-list" id="appList"></div><div class="btnrow"><button class="btn" id="saveApps">Сохранить список</button></div></div>
+    </section>
+    <section class="view" id="schedule">
+      <div class="card"><h3>Расписание фокуса</h3><p class="empty">Добавь временные интервалы, когда хочешь придерживаться режима. Сейчас расписание хранится как план и не включает системную блокировку.</p><div class="field"><label for="scheduleEnabled">Вести расписание</label><input id="scheduleEnabled" class="switch" type="checkbox" checked></div><div id="scheduleList"></div><div class="btnrow"><button class="btn secondary" id="addSchedule">Добавить интервал</button><button class="btn" id="saveSchedule">Сохранить</button></div></div>
+    </section>
+    <div class="foot">FOCUS · Локальный прототип · Данные сохраняются в этом браузере на этом устройстве</div>
+  </main>
+  <div class="toast" id="toast">Сохранено</div>
+<script>
+(()=>{
+  const $=id=>document.getElementById(id); const today=new Date();
+  const dateLabel=today.toLocaleDateString('ru-RU',{day:'numeric',month:'long'}); $('today').textContent=dateLabel.toUpperCase();
+  const defaultApps=[['Телефон','☎️',true],['Сообщения','💬',true],['Карты','🧭',true],['Банк','💳',false],['Telegram','✈️',false],['Instagram','◎',false],['YouTube','▶️',false],['TikTok','♪',false],['Игры','🎮',false],['Браузер','🌐',false]];
+  const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('focus_'+k))??d}catch{return d}};
+  let limit=load('limit',3),used=load('used',0),sessionStart=load('sessionStart',null),sessionElapsed=load('sessionElapsed',0),sessionActive=load('sessionActive',!!load('sessionStart',null)),apps=load('apps',defaultApps),schedules=load('schedules',[{from:'09:00',to:'12:00'},{from:'22:00',to:'23:30'}]),scheduleEnabled=load('scheduleEnabled',true);
+  const save=(k,v)=>localStorage.setItem('focus_'+k,JSON.stringify(v));
+  // Recover an active session on page open without charging time while FOCUS was closed.
+  if(sessionActive){sessionStart=Date.now();save('sessionStart',sessionStart);save('sessionActive',true)}else{sessionStart=null;save('sessionStart',null)}
+  const fmt=s=>{s=Math.max(0,Math.floor(s));return [Math.floor(s/3600),Math.floor(s%3600/60),s%60].map(n=>String(n).padStart(2,'0')).join(':')};
+  function elapsed(){return sessionElapsed+(sessionStart?Math.max(0,Math.floor((Date.now()-sessionStart)/1000)):0)}
+  function render(){let total=limit*3600,remain=Math.max(0,total-used-elapsed());$('remain').textContent=fmt(remain);$('usedStat').textContent=fmt(used+elapsed()).slice(0,5);$('leftStat').textContent=fmt(remain).slice(0,5);$('limitStat').textContent=limit+' ч';$('ring').style.setProperty('--pct',Math.min(100,(used+elapsed())/total*100));$('sessionClock').textContent=fmt(elapsed());$('scheduleEnabled').checked=scheduleEnabled;}
+  function toast(msg='Сохранено'){const t=$('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1500)}
+  function renderApps(){$('appList').innerHTML='';apps.forEach((a,i)=>{const row=document.createElement('div');row.className='app-row';row.innerHTML=`<div class="app-left"><div class="app-icon">${a[1]}</div><div><div>${a[0]}</div><div class="tag">${a[2]?'В списке разрешённых':'Не выбрано'}</div></div></div><input class="switch" type="checkbox" ${a[2]?'checked':''} aria-label="Разрешить ${a[0]}">`;row.querySelector('input').addEventListener('change',e=>{apps[i][2]=e.target.checked;row.querySelector('.tag').textContent=e.target.checked?'В списке разрешённых':'Не выбрано'});$('appList').append(row)})}
+  function renderSchedules(){$('scheduleList').innerHTML='';schedules.forEach((s,i)=>{let r=document.createElement('div');r.className='schedule-row';r.innerHTML=`<input type="time" value="${s.from}" aria-label="Начало"><input type="time" value="${s.to}" aria-label="Конец"><button class="xbtn" aria-label="Удалить интервал">Удалить</button>`;let ins=r.querySelectorAll('input');ins[0].addEventListener('change',e=>s.from=e.target.value);ins[1].addEventListener('change',e=>s.to=e.target.value);r.querySelector('button').addEventListener('click',()=>{schedules.splice(i,1);renderSchedules()});$('scheduleList').append(r)})}
+  document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab))}));
+  $('saveLimit').onclick=()=>{let n=Number($('dailyHours').value);if(!Number.isFinite(n)||n<.25||n>24){toast('Укажи от 0,25 до 24 часов');return}limit=n;save('limit',limit);$('dailyHours').value=String(limit);render();toast('Лимит сохранён')};
+  $('startSession').onclick=()=>{if(!sessionActive){sessionActive=true;sessionStart=Date.now();save('sessionActive',true);save('sessionStart',sessionStart);toast('Сессия началась')}else if(!sessionStart){sessionStart=Date.now();save('sessionStart',sessionStart);toast('Сессия продолжена')}render()};
+  $('stopSession').onclick=()=>{if(sessionActive){if(sessionStart)sessionElapsed+=Math.max(0,Math.floor((Date.now()-sessionStart)/1000));used+=sessionElapsed;sessionElapsed=0;sessionStart=null;sessionActive=false;save('used',used);save('sessionElapsed',0);save('sessionStart',null);save('sessionActive',false);toast('Сессия завершена')}render()};
+  $('saveApps').onclick=()=>{save('apps',apps);toast('Список сохранён')};
+  $('addSchedule').onclick=()=>{schedules.push({from:'13:00',to:'14:00'});renderSchedules()};
+  $('saveSchedule').onclick=()=>{scheduleEnabled=$('scheduleEnabled').checked;save('scheduleEnabled',scheduleEnabled);save('schedules',schedules);toast('Расписание сохранено')};
+  // Reset manual daily counter when local calendar date changes.
+  const dayKey=()=>{const d=new Date();return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`};
+  let lastDay=load('day',dayKey());if(lastDay!==dayKey()){used=0;sessionElapsed=0;sessionStart=null;save('used',0);save('sessionElapsed',0);save('sessionStart',null);save('day',dayKey())}else save('day',lastDay);
+
+  // Pause while FOCUS is not visible; resume automatically when it returns.
+  function pauseSession(){
+    if(sessionActive && sessionStart){
+      sessionElapsed+=Math.max(0,Math.floor((Date.now()-sessionStart)/1000));
+      sessionStart=null;
+      save('sessionElapsed',sessionElapsed);
+      save('sessionStart',null);
+      render();
+    }
+  }
+  function resumeSession(){
+    if(sessionActive && !sessionStart){
+      sessionStart=Date.now();
+      save('sessionStart',sessionStart);
+      render();
+    }
+  }
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseSession();else resumeSession()});
+  window.addEventListener('pagehide',pauseSession);
+  window.addEventListener('pageshow',resumeSession);
+  renderApps();renderSchedules();render();setInterval(render,1000);
+})();
+</script>
+<script>
+  // Register the offline app shell when hosted over HTTPS (for example, GitHub Pages).
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch((error) => {
+        console.warn('FOCUS offline support could not be enabled:', error);
+      });
+    });
+  }
+</script>
+</body>
+</html>
